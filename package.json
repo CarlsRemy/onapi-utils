@@ -1,0 +1,32 @@
+{
+  "name": "onapi-utils",
+  "version": "1.0.0",
+  "description": "Librería JavaScript/Node.js que permite consultar información pública del portal de la ONAPI (Oficina Nacional de la Propiedad Industrial de República Dominicana), incluyendo empresas registradas, marcas comerciales y patentes.  Está diseñada para desarrolladores que deseen verificar registros comerciales o de marcas.",
+  "main": "./dist/onapi-utils.min.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "terser src/onapi-utils.js --compress --mangle --output dist/onapi-utils.min.js --source-map url=onapi-utils.min.js.map",
+    "test": "mocha test/*",
+    "prepublish": "npm run build"
+  },
+  "author": "Carlos Ismael .Y .R",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CarlsRemy/onapi-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CarlsRemy/onapi-utils/issues"
+  },
+  "homepage": "https://github.com/CarlsRemy/onapi-utils#readme",
+  "dependencies": {
+    "axios": "^0.24.0"
+  },
+  "devDependencies": {
+    "chai": "4.3.8",
+    "mocha": "^10.4.0",
+    "terser": "^5.31.0"
+  }
+}
